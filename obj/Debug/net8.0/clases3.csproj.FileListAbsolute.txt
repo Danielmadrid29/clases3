@@ -1,0 +1,14 @@
+C:\Users\Pc\Desktop\proyecto3\clases3\obj\Debug\net8.0\clases3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\Desktop\proyecto3\clases3\obj\Debug\net8.0\clases3.AssemblyInfoInputs.cache
+C:\Users\Pc\Desktop\proyecto3\clases3\obj\Debug\net8.0\clases3.AssemblyInfo.cs
+C:\Users\Pc\Desktop\proyecto3\clases3\obj\Debug\net8.0\clases3.csproj.CoreCompileInputs.cache
+C:\Users\Pc\Desktop\proyecto3\clases3\bin\Debug\net8.0\clases3.exe
+C:\Users\Pc\Desktop\proyecto3\clases3\bin\Debug\net8.0\clases3.deps.json
+C:\Users\Pc\Desktop\proyecto3\clases3\bin\Debug\net8.0\clases3.runtimeconfig.json
+C:\Users\Pc\Desktop\proyecto3\clases3\bin\Debug\net8.0\clases3.dll
+C:\Users\Pc\Desktop\proyecto3\clases3\bin\Debug\net8.0\clases3.pdb
+C:\Users\Pc\Desktop\proyecto3\clases3\obj\Debug\net8.0\clases3.dll
+C:\Users\Pc\Desktop\proyecto3\clases3\obj\Debug\net8.0\refint\clases3.dll
+C:\Users\Pc\Desktop\proyecto3\clases3\obj\Debug\net8.0\clases3.pdb
+C:\Users\Pc\Desktop\proyecto3\clases3\obj\Debug\net8.0\clases3.genruntimeconfig.cache
+C:\Users\Pc\Desktop\proyecto3\clases3\obj\Debug\net8.0\ref\clases3.dll
